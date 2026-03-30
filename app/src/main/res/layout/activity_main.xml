@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Custom UI Component Library"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Styled Button Examples"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"/>
+
+        <!-- Primary Button -->
+
+        <com.example.m1h1.CustomButton
+            android:id="@+id/primaryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:buttonText="Primary Button"
+            app:buttonColor="#2962FF"
+            app:textColor="#FFFFFF"/>
+
+        <!-- Secondary Button -->
+
+        <com.example.m1h1.CustomButton
+            android:id="@+id/secondaryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:buttonText="Secondary Button"
+            app:buttonColor="#9E9E9E"
+            app:textColor="#FFFFFF"/>
+
+        <!-- Danger Button -->
+
+        <com.example.m1h1.CustomButton
+            android:id="@+id/dangerBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:buttonText="Danger Button"
+            app:buttonColor="#D32F2F"
+            app:textColor="#FFFFFF"/>
+
+        <!-- Success Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Success Button"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"/>
+
+        <!-- Success Button -->
+
+        <com.example.m1h1.CustomButton
+            android:id="@+id/successBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:buttonText="Success Button"
+            app:buttonColor="#2E7D32"
+            app:textColor="#FFFFFF"/>
+
+        <!-- Warning Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Warning Button"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"/>
+
+        <!-- Warning Button -->
+
+        <com.example.m1h1.CustomButton
+            android:id="@+id/warningBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:buttonText="Warning Button"
+            app:buttonColor="#F57C00"
+            app:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>
